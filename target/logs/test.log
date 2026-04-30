@@ -1,0 +1,46 @@
+2026-04-30 11:19:45.290 [main] INFO  c.clarivate.infra.support.BaseUiTest - Starting test with browser: chrome, baseUrl: https://www.google.com
+2026-04-30 11:19:45.292 [main] INFO  c.c.infra.driver.DriverFactory - Creating WebDriver for browser: chrome
+2026-04-30 11:19:45.799 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 147.0.7727.117 (resolved driver for Chrome 147)
+2026-04-30 11:19:45.818 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/gallner/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver
+2026-04-30 11:19:47.353 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session created
+2026-04-30 11:19:58.328 [main] INFO  c.clarivate.infra.support.BaseUiTest - Quitting WebDriver session
+2026-04-30 11:19:58.434 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session closed
+2026-04-30 11:20:32.668 [main] INFO  c.clarivate.infra.support.BaseUiTest - Starting test with browser: chrome, baseUrl: https://www.google.com
+2026-04-30 11:20:32.669 [main] INFO  c.c.infra.driver.DriverFactory - Creating WebDriver for browser: chrome
+2026-04-30 11:20:32.790 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 147.0.7727.117 (resolved driver for Chrome 147)
+2026-04-30 11:20:32.805 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/gallner/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver
+2026-04-30 11:20:33.547 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session created
+2026-04-30 11:20:48.361 [main] INFO  c.clarivate.infra.support.BaseUiTest - Quitting WebDriver session
+2026-04-30 11:20:48.468 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session closed
+2026-04-30 11:20:55.135 [main] INFO  c.clarivate.infra.support.BaseUiTest - Starting test with browser: chrome, baseUrl: https://www.google.com
+2026-04-30 11:20:55.136 [main] INFO  c.c.infra.driver.DriverFactory - Creating WebDriver for browser: chrome
+2026-04-30 11:20:55.260 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 147.0.7727.117 (resolved driver for Chrome 147)
+2026-04-30 11:20:55.274 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/gallner/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver
+2026-04-30 11:20:56.006 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session created
+2026-04-30 11:21:10.770 [main] INFO  c.clarivate.infra.support.BaseUiTest - Quitting WebDriver session
+2026-04-30 11:21:10.874 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session closed
+2026-04-30 11:22:16.121 [main] INFO  c.clarivate.infra.support.BaseUiTest - Starting test with browser: chrome, baseUrl: https://www.google.com
+2026-04-30 11:22:16.122 [main] INFO  c.c.infra.driver.DriverFactory - Creating WebDriver for browser: chrome
+2026-04-30 11:22:16.244 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 147.0.7727.117 (resolved driver for Chrome 147)
+2026-04-30 11:22:16.258 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/gallner/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver
+2026-04-30 11:22:16.840 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session created
+2026-04-30 11:22:43.803 [main] INFO  c.clarivate.infra.support.BaseUiTest - Quitting WebDriver session
+2026-04-30 11:22:53.186 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session closed
+2026-04-30 11:23:18.172 [main] INFO  c.clarivate.infra.support.BaseUiTest - Starting test with browser: chrome, baseUrl: https://www.google.com
+2026-04-30 11:23:18.173 [main] INFO  c.c.infra.driver.DriverFactory - Creating WebDriver for browser: chrome
+2026-04-30 11:23:18.298 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 147.0.7727.117 (resolved driver for Chrome 147)
+2026-04-30 11:23:18.313 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/gallner/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver
+2026-04-30 11:23:19.035 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session created
+2026-04-30 11:23:45.618 [main] INFO  c.clarivate.infra.support.BaseUiTest - Quitting WebDriver session
+2026-04-30 11:23:53.233 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session closed
+2026-04-30 11:24:26.227 [main] INFO  c.clarivate.infra.support.BaseUiTest - Starting test with browser: chrome, baseUrl: https://www.google.com
+2026-04-30 11:24:26.229 [main] INFO  c.c.infra.driver.DriverFactory - Creating WebDriver for browser: chrome
+2026-04-30 11:24:26.352 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 147.0.7727.117 (resolved driver for Chrome 147)
+2026-04-30 11:24:26.367 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/gallner/.cache/selenium/chromedriver/mac-arm64/147.0.7727.117/chromedriver
+2026-04-30 11:24:26.965 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session created
+2026-04-30 11:24:28.110 [main] INFO  c.c.i.t.GoogleSearchResultCountTest - Current URL after navigation: https://www.google.com/
+2026-04-30 11:24:28.113 [main] INFO  c.c.i.t.GoogleSearchResultCountTest - Page title after navigation: Google
+2026-04-30 11:24:33.377 [main] INFO  c.c.i.t.GoogleSearchResultCountTest - Current URL after search: https://www.google.com/search?q=selenium+webdriver&sca_esv=b1a26de8ae204cfe&source=hp&ei=uxHzaYXRD5DU5OUP78KWuQo&iflsig=AFdpzrgAAAAAafMfy4hwlySkjePPap7Lvu5e7YwLzhH1&sei=wBHzaZKVG96ihbIPr7-NoA0
+2026-04-30 11:24:33.380 [main] INFO  c.c.i.t.GoogleSearchResultCountTest - Page title after search: selenium webdriver - חיפוש ב-Google
+2026-04-30 11:24:53.734 [main] INFO  c.clarivate.infra.support.BaseUiTest - Quitting WebDriver session
+2026-04-30 11:25:02.592 [main] INFO  c.clarivate.infra.support.BaseUiTest - WebDriver session closed

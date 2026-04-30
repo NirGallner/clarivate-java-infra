@@ -1,0 +1,6 @@
+com/clarivate/infra/tests/GoogleSearchResultCountTest.class
+com/clarivate/infra/support/ResultCountParser.class
+com/clarivate/infra/driver/DriverFactory.class
+com/clarivate/infra/config/ExecutionConfig.class
+com/clarivate/infra/pages/GoogleSearchPage.class
+com/clarivate/infra/support/BaseUiTest.class

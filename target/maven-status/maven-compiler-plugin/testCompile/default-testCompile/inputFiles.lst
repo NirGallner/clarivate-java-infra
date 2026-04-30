@@ -1,0 +1,6 @@
+/Users/gallner/code/clarivate-java-infra/src/test/java/com/clarivate/infra/config/ExecutionConfig.java
+/Users/gallner/code/clarivate-java-infra/src/test/java/com/clarivate/infra/driver/DriverFactory.java
+/Users/gallner/code/clarivate-java-infra/src/test/java/com/clarivate/infra/pages/GoogleSearchPage.java
+/Users/gallner/code/clarivate-java-infra/src/test/java/com/clarivate/infra/support/BaseUiTest.java
+/Users/gallner/code/clarivate-java-infra/src/test/java/com/clarivate/infra/support/ResultCountParser.java
+/Users/gallner/code/clarivate-java-infra/src/test/java/com/clarivate/infra/tests/GoogleSearchResultCountTest.java
